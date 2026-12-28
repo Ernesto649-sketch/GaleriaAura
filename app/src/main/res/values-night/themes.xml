@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GaleriaAura" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/aura_primary</item>
+        <item name="colorOnPrimary">@color/aura_on_primary</item>
+        <item name="colorPrimaryContainer">@color/aura_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/aura_on_primary_container</item>
+        <item name="android:colorBackground">@color/aura_bg</item>
+        <item name="colorSurface">@color/aura_surface</item>
+        <item name="colorSurfaceVariant">@color/aura_surface_variant</item>
+        <item name="colorOnSurface">@color/aura_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/aura_on_surface_variant</item>
+        <item name="colorOutline">@color/aura_outline</item>
+        <item name="colorError">@color/aura_danger</item>
+        <item name="android:statusBarColor">@color/aura_surface</item>
+        <item name="android:navigationBarColor">@color/aura_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

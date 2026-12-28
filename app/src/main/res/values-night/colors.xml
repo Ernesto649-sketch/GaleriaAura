@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_primary">#8F82FF</color>
+    <color name="aura_primary_container">#2B2466</color>
+    <color name="aura_on_primary">#110C38</color>
+    <color name="aura_on_primary_container">#E8E4FF</color>
+
+    <color name="aura_bg">#0B0B10</color>
+    <color name="aura_surface">#15151E</color>
+    <color name="aura_surface_variant">#1F1F2C</color>
+    <color name="aura_outline">#2A2A38</color>
+    <color name="aura_on_surface">#F3F3F8</color>
+    <color name="aura_on_surface_variant">#9898AA</color>
+    <color name="aura_placeholder">#1D1D28</color>
+
+    <color name="aura_danger">#FF6469</color>
+    <color name="aura_favorite">#FF5C7C</color>
+    <color name="aura_scrim">#B3000000</color>
+    <color name="aura_viewer_bg">#000000</color>
+    <color name="aura_viewer_bar">#D90A0A0F</color>
+    <color name="aura_selection_overlay">#668F82FF</color>
+</resources>

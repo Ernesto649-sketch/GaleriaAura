@@ -1,0 +1,1 @@
+# Galeria Aura proguard rules
