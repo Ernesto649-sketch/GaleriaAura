@@ -3,7 +3,10 @@
 Galería multimedia nativa para Android (API 24–35), 100% local y en español.
 
 ## Descarga e instalación
-Descarga `GaleriaAura.apk` desde la sección de **Releases** (`v1.0.0`), ábrelo en tu celular Android y habilita *"Instalar apps desconocidas"* si el sistema lo solicita.
+Descarga directamente **[GaleriaAura.apk](https://github.com/Ernesto649-sketch/GaleriaAura/raw/main/releases/GaleriaAura.apk)** (5.8 MB), ábrelo en tu celular Android y habilita *"Instalar apps desconocidas"* si el sistema lo solicita.
+
+- **SHA-256:** `4798c955e046af15de6377c77b0277dc0751dd5be2581b6232a25347deab5eef`
+- **Compatibilidad:** Android 7.0 (API 24) a Android 15+ (API 35)
 
 ## Características
 - **Permisos modernos:** Android 13/14+ (`READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, selección parcial `READ_MEDIA_VISUAL_USER_SELECTED`) y compatibilidad con Android 7–12.
